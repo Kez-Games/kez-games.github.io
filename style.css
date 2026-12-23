@@ -1,0 +1,112 @@
+/* Kez Games: one stylesheet, system fonts only (no outside requests, no cookies) */
+:root {
+  --orange: #f7931e;
+  --orange-dark: #f15a24;
+  --purple: #7c288e;
+  --purple-dark: #4b1657;
+  --ink: #2b1d12;
+  --soft: #6b5a4c;
+  --paper: #fffaf3;
+  --card: #ffffff;
+  --line: #f0e2cf;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a { color: var(--purple); }
+a:hover { color: var(--orange-dark); }
+
+.top {
+  background: var(--purple);
+  color: #fff;
+}
+.top .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.top a { color: #fff; text-decoration: none; font-weight: 700; }
+.top a:hover { color: #ffd9a8; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 19px; }
+.brand img { width: 40px; height: 40px; }
+.top nav { display: flex; gap: 18px; font-size: 15px; }
+
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+.hero { text-align: center; padding: 48px 0 24px; }
+.hero img { width: 220px; height: 220px; }
+.hero h1 { font-size: 38px; margin: 12px 0 4px; color: var(--purple); letter-spacing: 0.5px; }
+.hero p { color: var(--soft); margin: 0 auto; max-width: 520px; }
+
+.card {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 22px;
+  padding: 22px;
+  margin: 28px 0;
+  box-shadow: 0 6px 0 var(--line);
+}
+.card img { width: 128px; height: 128px; border-radius: 26px; flex: none; }
+.card h2 { margin: 0 0 4px; color: var(--purple); }
+.card p { margin: 0 0 10px; }
+
+.pill {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 15px;
+}
+.pill.soon { background: #c9b8a6; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 15px; }
+
+.doc { padding: 32px 0 8px; }
+.doc h1 { color: var(--purple); font-size: 32px; line-height: 1.25; margin: 0 0 4px; }
+.doc h2 { color: var(--purple); font-size: 22px; margin: 34px 0 6px; }
+.doc h3 { font-size: 18px; margin: 22px 0 4px; }
+.doc .meta { color: var(--soft); font-size: 15px; margin: 0 0 18px; }
+.doc .summary {
+  background: #fff3e2;
+  border-left: 5px solid var(--orange);
+  border-radius: 10px;
+  padding: 12px 18px;
+}
+.doc table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0; }
+.doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.doc th { background: #fff3e2; }
+
+footer {
+  margin-top: 48px;
+  padding: 22px 0 32px;
+  border-top: 2px solid var(--line);
+  color: var(--soft);
+  font-size: 14px;
+}
+footer p { margin: 4px 0; }
+
+@media (max-width: 560px) {
+  .card { flex-direction: column; text-align: center; }
+  .links { justify-content: center; }
+  .hero h1 { font-size: 30px; }
+  .top nav { gap: 12px; }
+}
