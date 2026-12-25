@@ -20,7 +20,7 @@
     <p class="meta">Last updated: 25 December 2026</p>
 
     <div class="summary">
-      <p><strong>In short:</strong> Squishy Truck doesn't ask for your name, email or phone number, and you don't make an account. The game uses an anonymous player number to save your progress and your place on the world leaderboard. It shows ads. Only if you say <em>yes</em> to the privacy question in the game do we use your device data for ads that suit you and count anonymously how the game is played. You can change your answer at any time under <strong>Settings → Privacy</strong>.</p>
+      <p><strong>In short:</strong> Squishy Truck doesn't ask for your name, email or phone number, and you don't make an account. The game uses a player number (on Android linked to your Google Play Games profile, if you have one) to save your progress and your place on the world leaderboard. It shows ads. Only if you say <em>yes</em> to the privacy question in the game do we use your device data for ads that suit you and count anonymously how the game is played. You can change your answer at any time under <strong>Settings → Privacy</strong>.</p>
     </div>
 
     <h2>1. Who we are</h2>
@@ -28,14 +28,18 @@
 
     <h2>2. What we use, and why</h2>
 
-    <h3>a. Your anonymous player number, game progress and the world leaderboard</h3>
-    <p>When the game starts, it signs in anonymously with Unity Gaming Services. This creates a random player number; it isn't linked to your name, email or Google account. We use it to:</p>
+    <h3>a. Your player number, game progress and the world leaderboard</h3>
+    <p>When the game starts, it signs in anonymously with Unity Gaming Services. This creates a random player number; it isn't linked to your name or email (on Android it can be linked to your Play Games profile, see below). We use it to:</p>
     <ul>
       <li><strong>save your progress</strong> in the cloud (red coins, vehicles and backgrounds you own, your best scores, the name you last typed for the leaderboard, which tutorials you finished), so it stays safe on your phone and can be restored;</li>
       <li><strong>show the world leaderboard</strong>: your score and the name you type on the high score page. <strong>This name is visible to other players</strong>, so please don't use your full real name. Rude names are replaced by “Player”. We may remove a leaderboard entry with an offensive name, and stop a player who keeps misusing it from entering new scores: we then keep their player number on a block list for as long as the block lasts;</li>
       <li><strong>keep the leaderboard fair</strong>: a score is checked on the server before it's accepted, using the length of the game and the number of trucks.</li>
     </ul>
     <p><em>Legal basis:</em> needed to provide the game features you use (Article 6(1)(b) GDPR), and our legitimate interest in a fair leaderboard (Article 6(1)(f) GDPR).</p>
+
+    <h4>Google Play Games (Android)</h4>
+    <p>If you're signed in to Google Play Games on your phone, the game signs in with it at start (Google shows a short “Welcome back” banner); there's no button and nothing to type. Google then gives Unity Gaming Services your <strong>Play Games player ID</strong>, and it's linked to your player number. That's all the game gets from Google: not your email address or the name of your Google account. This way your progress follows you to a new phone that uses the same Google account. Without Play Games, or if you're not signed in to it, the game works as before with an anonymous player number. You can turn Play Games off, or delete your Play Games profile, in the Google Play Games settings on your phone; on request we also unlink it.</p>
+    <p><em>Legal basis:</em> needed to keep your progress with your account, a feature of the game (Article 6(1)(b) GDPR).</p>
 
     <h3>b. Ads</h3>
     <p>The game is free and shows ads: sometimes before a game, and when you choose to watch one (to keep playing after game over, or for a red coin in the shop). Ads are delivered by <strong>Unity LevelPlay</strong> and the ad network <strong>Unity Ads</strong> (Unity Technologies). To show an ad, they use technical data of your device, such as its model, operating system, language, IP address and, on Android, the advertising ID.</p>
@@ -47,7 +51,7 @@
     <p>If you buy <strong>No Ads</strong>, the game no longer shows ads before games, and keeping playing after game over is free. The ads you choose to watch in the shop for a red coin stay available.</p>
 
     <h3>c. Play statistics</h3>
-    <p><strong>Only if you say yes</strong>, the game sends anonymous play statistics to Unity Analytics, linked to your anonymous player number: for example how long a game lasts, the score and number of trucks, how far you got in the tutorial, which items you bought in the shop, your red coin balance, which screens you open and whether you watched an ad to the end. We use them to make the game better and fairer (for example its difficulty and prices). If you later say no, the game stops sending them and asks Unity to delete what was sent.</p>
+    <p><strong>Only if you say yes</strong>, the game sends anonymous play statistics to Unity Analytics, linked to your player number: for example how long a game lasts, the score and number of trucks, how far you got in the tutorial, which items you bought in the shop, your red coin balance, which screens you open and whether you watched an ad to the end. We use them to make the game better and fairer (for example its difficulty and prices). If you later say no, the game stops sending them and asks Unity to delete what was sent.</p>
     <p><em>Legal basis:</em> your consent (Article 6(1)(a) GDPR).</p>
 
     <h3>d. Purchases</h3>
@@ -68,13 +72,14 @@
     <table>
       <tr><th>Party</th><th>For</th></tr>
       <tr><td>Unity Technologies (Unity Gaming Services, Unity Analytics, Unity Cloud Diagnostics, Unity LevelPlay, Unity Ads, Unity IAP)</td><td>Sign-in, cloud save, leaderboard, play statistics (only with your yes), error reports, ads, the No Ads purchase</td></tr>
-      <tr><td>Google (Google Play)</td><td>Downloading the game, the No Ads purchase, crash reports</td></tr>
+      <tr><td>Google (Google Play)</td><td>Downloading the game, the No Ads purchase, crash reports, the Play Games sign-in (Android)</td></tr>
     </table>
     <p>If we add other ad networks, we'll list them here first. Unity is based in the United States. Data sent there is protected by the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
 
     <h2>5. How long we keep it</h2>
     <ul>
       <li>Your cloud save and leaderboard entry: as long as you play. Leaderboards may be reset; on request we delete your data sooner.</li>
+      <li>The link to your Play Games player ID: as long as your player number exists; on request it's removed sooner.</li>
       <li>Play statistics: as long as Unity Analytics keeps them (see Unity's policy); when you say no in the game, or on request, they're deleted sooner.</li>
       <li>Error reports: as long as Unity keeps them (see Unity's policy); on request they're deleted sooner.</li>
       <li>Ad data: kept by Unity according to its own privacy policy.</li>
